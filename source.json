@@ -500,6 +500,15 @@
       "bundleIdentifier": "com.github.lingyan000.fluxdo",
       "versions": [
         {
+          "version": "0.2.33",
+          "buildVersion": "2026121422",
+          "date": "2026-12-14",
+          "localizedDescription": "这次更新让长帖滚动和单手选楼更顺畅，修复了刷新话题漏楼、切换回复框丢字，以及部分设备闪退和视频无法播放的问题。\n\n### 📖 话题漏楼、长帖滚动与单手操作\n\n- 修复了打开、刷新话题或跳楼时漏掉新回复的问题。点同一话题的楼层链接会直接定位，不再重复打开页面。\n- 在长帖里往回翻，引用和代码不会自己收起，轮播图也能停在刚才那张。修复了动态签名闪烁、帖子上下跳动和图片下方出现大片空白的问题。\n- 修复了拖选文字经过图片时卡住、松手后选区消失和自动滚动超出本帖范围的问题。\n- 上下刷帖时更少误触翻页和返回，手动画框打码也不容易误退出。底栏横滑选楼时，松手落点更准。\n- Android 上慢拖列表、松手滑行更连贯。回看大表格、长代码和多图帖时更少卡顿。\n\n### ✍️ 回复草稿、键盘和表情面板\n\n- 修复了切换快捷回复和全屏回复时丢字、旧草稿覆盖新内容、误报草稿冲突的问题。\n- 修复了手机键盘和工具面板重叠、表情面板越变越矮，以及加分和问答评论框切回键盘时上下跳动的问题。\n- 富文本编辑器（实验性）修复了插入模板后分隔线丢失、无法切回富文本的问题。输入 @ 支持中文和带空格的昵称，输入 # 可查找分类与标签。\n- 有发帖权限时，点回复框顶部的「作为链接话题回复」，就能带着正文和原楼层链接另开话题。\n\n### 🛠️ 启动、闪退与更新\n\n- 修复了部分 Android 14 及以上设备打开内嵌网页时闪退，以及部分配备 AMD 显卡的 Windows 电脑加载图片时崩溃的问题。\n- 修复了部分 Android 设备上插件无法启动或卸载、微应用打不开的问题。重试更新无需重复下载已校验的安装包，确认页打不开时会尝试改用系统安装器。\n- 长时间看图、看视频和浏览网页时，内存占用有所降低。切换账号后，旧账号的书签同步和聊天状态也会及时清理。\n- 修复了刚启动就误报 CDK 授权过期的问题。领取前断网，恢复网络后可以重试。\n\n### 🌐 网络连接与加载\n\n- 修复了兼容模式下长时间停在启动页的问题。加载连续超时时，应用会尝试换一条连接重试。\n- 减少了启动时重复验证的情况。验证和浏览的出口 IP 不一致时，可按提示开启临时兼容模式。\n- 在「网络设置 → 高级 → IP 协议」中可选自动、IPv4 优先或 IPv6 优先。网络不支持 IPv6 时会更快转向 IPv4。\n\n### 🎬 视频播放与图片识字\n\n- 修复了 Android 启动后视频全部无法播放、画面盖住弹窗的问题。帖内 HDR 视频不易发灰，支持 HDR 的设备全屏播放时可显示更亮的高光。\n- 修复了部分外链视频无法播放的问题，也改善了 iOS 和 macOS 对外链音视频的兼容性。\n- 看图识字时连点同一行可选中整段，查看全文时可转换全角或半角标点。整图翻译可在「按段翻译」和「逐行翻译」之间切换。\n\n### 📊 全屏表格与阅读设置\n\n- 帖内表格可全屏搜索、排序、冻结首列，只看需要对比的列。手机上可切换到卡片视图，还能复制表格粘贴到 Excel。\n- 正文排版随阅读区域宽度调整，新增四款字体。「转场与手势」可调整或关闭页面动效，Android 还可单独设置侧滑返回的预览效果。\n\n### 🔖 书签撤销与「稍后阅读」入口\n\n- 在书签页误删论坛书签，4 秒内撤销可保留提醒。误删本地收藏，撤销时也会恢复离线正文。自动收藏时可一并保存首帖或所选回复。\n- 「稍后阅读」新增首页内嵌入口，点清单顶部的双箭头即可切换。也可以长按悬浮球，滑到卡片上松手继续阅读。\n\n<details>\n<summary>📋 完整更新明细(点击展开)</summary>\n\n## [0.2.33] - 2026-12-14\n\n\n### 🌟 新功能\n\n- 为网络请求与建连日志补充地址族诊断字段 by @Lingyan000\n\n- 优化稍后阅读卡片与长按选帖，支持首页内嵌入口 by @Lingyan000\n\n- 新增帖子表格全屏查看页及排序筛选、卡片视图与多格式导出 by @Lingyan000\n\n- 接入响应式帖子正文排版规范并扩展可选正文字体与垂直度量归一化 by @Lingyan000\n\n- 连接监控页展示请求远端 IP 与协议族标识，并覆盖失败与代理连接 by @Lingyan000\n\n- 新增内容展示样式设置，支持自定义表格外观与列宽方式 by @Lingyan000\n\n- 优化 IPv6 路由自动治理与事件驱动竞速，升级全局 IP 协议三态设置 by @Lingyan000\n\n- 实现动态 SVG 跨帖运行期内存复用并修复签名滚动闪烁与高度跳动 by @Lingyan000\n\n- 完善动态 SVG 与受控位图缓存策略、逐跳凭据校验及图像流生命周期 by @Lingyan000\n\n- 为复杂静态 SVG 接入 Rust resvg 原生光栅化核心 by @Lingyan000\n\n- 为苹果端音视频新增无 Range 服务端回环流式 206 兼容代理 by @Lingyan000\n\n- 升级代码块卡片界面、虚拟化直绘渲染并修复自动换行行号 by @Lingyan000\n\n- 抽离公共光学模糊过渡原语、接入首批原位切换场景并补充组件规范 by @Lingyan000\n\n- 优化编辑器源码与富文本切换动画及软键盘保活体验 by @Lingyan000\n\n- 完善富文本编辑器宿主拆分、交互手感与多端界面体验 by @Lingyan000\n\n- 补齐网络核心隧道断开、请求监控数据与双通道出口检测能力 by @Lingyan000\n\n- 优化富文本撰写器快捷补全、双端上下文工具栏、选区气泡条与原地源码接线 by @Lingyan000\n\n- 补齐 Android 视频 HDR 色调映射与全屏真 HDR 表面无缝升级 by @Lingyan000\n\n- 升级预测式返回、全跟手页面转场并新增转场与手势设置 by @Lingyan000\n\n- 书签删除支持撤销 by @Lingyan000\n\n- 支持在回复编辑器切换为链接话题回复并优化顶栏交互 by @Lingyan000\n\n- 增强 OCR 段落选区、译图精准擦除、模型并行拉取与标点转换 by @Lingyan000\n\n- 全面优化移动端富文本输入、模板往返、@ 提及与预览渲染体验 by @Lingyan000\n\n\n### 🐛 修复\n\n- 修复加分与问答评论弹层表情键盘切换塌底和抖动 by @Lingyan000\n\n- 修复同一帖内滚动时折叠等交互状态丢失的问题 by @Lingyan000\n\n- 修复旧版 WebView 无法启动微应用的问题 by @Lingyan000\n\n- 修复外链视频缺少来源信息导致播放失败的问题 by @Lingyan000\n\n- 修复长帖正文截断头像光晕的问题 by @Lingyan000\n\n- 默认启用 Android 列表慢拖平滑和中速衔接 by @Lingyan000\n\n- 修复插件自动更新测试在 Windows 清理临时目录时的文件占用 by @Lingyan000\n\n- 修复命令行工具测试临时项目缺少补丁脚本的问题 by @Lingyan000\n\n- 修复 Android WebView 全屏时 Flutter 浮层局部露出 by @Lingyan000\n\n- 修复快捷回复与全屏回复切换时正文和草稿不同步 by @Lingyan000\n\n- 修复 Flatpak 包补丁缺失、Windows unzip 缺失与插件工具前导脚本同步 by @Lingyan000\n\n- 修复 H3 探针随机 UDP 端口与同端口 TCP 绑定冲突 by @Lingyan000\n\n- 修复认证 Cookie 回写窗口、迟到写删自愈与未决重放边界 by @Lingyan000\n\n- 更新 fluxdo_render 子模块以修复段尾换行引发的图后大块空白 by @Lingyan000\n\n- 修复移动端编辑器键盘、表情面板与工具抽屉三态互斥及面板缩矮问题 by @Lingyan000\n\n- 修复跨账号状态、MessageBus、媒体缓存与 Skia 原生资源内存泄漏 by @Lingyan000\n\n- 修复 Android/Apple 原生通道、QJS 运行时与媒体转码内存泄漏及任务隔离 by @Lingyan000\n\n- 修复 Windows 与 Linux WebView 原生层资源、纹理及桥接内存泄漏 by @Lingyan000\n\n- 修复复用 HTTP/2 连接劣化卡死与超时重试按失败连接 ID 精准换连 by @Lingyan000\n\n- 修复帖子选区松手消失、图片托柄卡死与边缘滚动越界 by @Lingyan000\n\n- 修复话题详情页在 MessageBus 实时推送场景下漏楼问题 by @Lingyan000\n\n- 修复 Android 视频插件无 Binding 注册崩溃并补齐初始化错误落盘日志 by @Lingyan000\n\n- 优化网络核心路由记忆、TLS 票据清理与可重试读取超时恢复 by @Lingyan000\n\n- 修复 refreshPost 尾部重试丢失 updatedAt 导致重复拉取单帖 by @Lingyan000\n\n- 修复 CF 手动验证期间续期竞态并补齐短窗口复发兼容模式兜底 by @Lingyan000\n\n- 修复创建话题入场缩放转场导致富文本块把手\n\n…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.33/fluxdo-unsigned.ipa",
+          "size": 52373657,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.2.32",
           "buildVersion": "2026120215",
           "date": "2026-12-02",
@@ -1236,6 +1245,15 @@
     {
       "bundleIdentifier": "psyche.kelivo",
       "versions": [
+        {
+          "version": "1.3.10",
+          "buildVersion": "95",
+          "date": "2026-12-14",
+          "localizedDescription": "## What's Changed\n\n- feat: Add assistant subtask delegation with concurrent subagents, favorite model selection, follow-ups, and promotion to standalone chats.\n- feat: Add assistant-scoped app control to inspect and update Kelivo settings in chat with approval prompts and undo.\n- feat: Redesign the mobile provider details page.\n- feat: Add an optional two-line layout and scrubbable right-side provider index to the mobile model picker.\n- feat: Support per-request context-length pricing tiers and fixed per-request model pricing.\n- feat: Add options to show cumulative conversation cost in token details and display the message usage footer in English.\n- feat: Support GPT-6.3 Astra audio and hosted video inputs in the OpenAI Responses API.\n- feat: Add Volcengine Doubao Speech 3.0 and 2.0 text-to-speech services.\n- feat: Support Nano Banana 3 image generation options in Creation, including 8K resolution, transparent backgrounds, and output formats.\n- feat: Allow previewing draft reference images in the Creation workbench.\n- feat: Add a setting to choose whether chat titles generate after the first message or the first reply.\n- feat: Add long-press image actions in the Android built-in browser to save, copy, copy image address, or open externally.\n- feat: Allow revisiting the current version's release notes from the About header.\n- feat: Show confirmation feedback after duplicating a conversation and add haptic feedback when copying translations.\n- fix: Honor OpenAI Codex reasoning effort presets and enable Fast mode for GPT-6.3 Astra.\n- fix: Preserve original message timestamps across context compression, edits, and conversation copies, and show the configured model display name in compression settings.\n- fix: Preserve decimal precision for partial cache hit rates so they are not rounded to 0% or 100%.\n- fix: Honor aspect ratios and custom sizes on OpenAI-compatible image endpoints, show friendly model names, and sharpen high-density covers in Creation.\n- fix: Restore chat reading position when returning from Creation and keep the Android navigation bar transparent on the Creation page.\n- fix: Fix desktop input focus after sending, keyboard paging when replies scroll off-screen, and duplicate reasoning titles during rapid slider drags.\n- fix: Keep keyboard-shared stickers in the focused chat composer on Android.\n- fix: Refine mobile chat font size adjustment to 1% steps and fix mobile assistant tab sizing and tool detail header alignment.\n- fix: Isolate orphan session cleanup failures, recover inaccessible orphan directories, and protect active terminal sessions.\n- fix: Skip unreadable entries, sockets, and pipes during recursive workspace grep and glob searches.\n- fix: Recognize additional OpenRouter model families and Dots with updated grouping and icons.\n- fix: Reword the shared skill prompt to avoid triggering HTTP 429 errors on Antigravity.\n\nFull Changelog: https://github.com/Chevey339/kelivo/compare/v1.3.9...v1.3.10\n\n\nUpstream release: https://github.com/Chevey339/kelivo/releases/tag/v1.3.10",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_ios_1.3.10%2B95.ipa",
+          "size": 55740946,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.3.9",
           "buildVersion": "92",
@@ -2079,6 +2097,15 @@
       "bundleIdentifier": "com.zephyr.breeze",
       "versions": [
         {
+          "version": "3.1.4",
+          "buildVersion": "2227",
+          "date": "2026-12-14",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.4]\n\n### 功能更新\n\n- 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n- 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by [wCSnDb](https://github.com/wCSnDb)\n- 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by [wCSnDb](https://github.com/wCSnDb)\n- 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n- 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n- 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n- 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by [wCSnDb](https://github.com/wCSnDb)\n- 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载进度），并适配平板设备\n- 安卓端首次开始下载时新增电池优化设置引导，减少后台下载被系统中断的概率；同时新增适配系统主题图标的桌面图标 by [wCSnDb](https://github.com/wCSnDb)\n- iOS 端在应用行为设置中新增「iOS 后台保活（实验性）」开关，用于尽量维持后台下载不被系统挂起\n- 关于页面新增 Matrix 交流群组入口（与 Telegram 群组消息互通）\n\n### 修复\n\n- 修复进出漫画详情页时封面转场动画闪烁、遮挡、列表滚动后位置错位、多层连续跳转返回异常及 iOS 侧滑返回显示异常的问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复书架多选操作栏在移动端被悬浮底部导航栏遮挡的问题\n- 修复桌面端搜索框文字位置与字距显示异常的问题\n- 修复鼠标悬停与透明色过渡动画中界面短暂发灰的问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 切换条漫/翻页阅读模式及单双页时保持当前阅读进度，并优化条漫列模式定位与放大切换原图时的画面衔接\n- 优化漫画编辑流程，操作即时保存并改善选图体验\n- 为 Windows、macOS、Linux 桌面端列表与弹窗添加鼠标滚轮平滑滚动，并改善无极滚轮的滚动流畅度 by [wCSnDb](https://github.com/wCSnDb)\n- 优化追更页在大量记录下的加载流畅度，减少打开和刷新时的界面卡顿\n\n### ui调整\n\n- 移动端底部导航栏升级为悬浮胶囊样式，优化跨页切换动画与墨水屏适配，并为底栏与桌面端侧栏添加图标动效及按压反馈 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.4.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/windows-installer-v3.1.4.exe) |\n| **macOS** | [Breeze-macOS-v3.1.4.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-macOS-v3.1.4.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.4.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/app-arm64-v8a-release-v3.1.4.apk) |\n| **iOS** | [Breeze-iOS-v3.1.4.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa) |\n| **Linux** | [breeze-v3.1.4.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze-v3.1.4.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.4_amd64-v3.1.4.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze_3.1.4_amd64-v3.1.4.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.4.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-ohos-arm64-v3.1.4.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。\n\n\nUpstream release: https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "3.1.3",
           "buildVersion": "2226",
           "date": "2026-12-06",
@@ -2358,6 +2385,15 @@
     {
       "bundleIdentifier": "opensource.jasmine",
       "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "55",
+          "date": "2026-12-14",
+          "localizedDescription": "## 这次是强制更新, 因为通信协议变了, 不更新就无法使用。如果是从较旧的版本升级上来, 安装后请更换或者刷新一下分流。\r\n\r\n更新内容: \r\n1. 升级了通信协议, 解决了不能登录的问题\r\n2. 增加了发电方式\r\n3. 图片超分\r\n4. 修复了删除单个浏览记录之后不能再次进入该漫画的问题\r\n5. 修复了软件体积越用越大\r\n\r\n<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车, 显示不出来图片 分流用cdnhth 之后换别的漫画重试\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles fonctionnalités ont été ajoutées ; veuillez les trouver dans les paramètres.\r\n\r\n-----\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\njm://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n55566686648= for Calculator\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lie\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.1/jasmine-v1.8.1-nosign.ipa",
+          "size": 18102704,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.7.27",
           "buildVersion": "54",
@@ -2739,6 +2775,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.77",
+          "buildVersion": "102",
+          "date": "2026-12-14",
+          "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详情、UP 主空间等页面返回视频页或番剧页时接着播，不再黑屏重新加载。\n- 番剧简介页照官方客户端重排：标题、统计行、追番按钮、选集卡片、花絮和相关推荐的尺寸、字号、间距都照官方。\n- 视频页照官方规格：\n  - 相关推荐换成官方卡片。\n  - 分 P 选集条重排。\n  - 「简介 评论」标签和下面的内容对齐。\n- 列表照官方客户端尺寸：稍后再看、历史、收藏、排行、搜索、追番、关注 / 粉丝、消息等页面，封面、字号和边距都按官方规格，每行下面加细线。\n- 信息流、搜索结果、番剧卡、直播卡、动态卡和评论跟随「字号」设置，换字体时也一起变。\n- 投币弹窗照 PiliPlus 重做：\n  - 全屏半透明浮层，左右切换投一枚或两枚。\n  - 点 22 娘或上滑投币。\n- UP 主投稿列表的「定位至上次观看」改成按观看记录找，没在「播放全部」里看过也能用。\n- 主题商店标出「适配 Duo」的主题；在 iPhone Duo 上，首页多一排专区，筛选里也多一个「适配 Duo」。\n- 作品详情和 UP 主资料页滚动更顺。\n- 离线缓存的全屏播放也有转屏键，手机竖过来时点一下就转成竖屏（这部分还没在真机上实测）。\n- 为防止被注入和篡改，App 在被越狱插件注入、在 LiveContainer 这类 App 里托管运行，或代码被改过时，会在启动时直接退出。自己重签安装不受影响。\n\n### 修复\n\n- iOS 27 上点开消息提醒或 Agent 通知时闪退。\n- 充电专属视频（试看）切到听视频时放不出声。\n- iOS 17 悬浮底栏：从竖屏视频返回后多出一条系统底栏。\n- 大力下拉 UP 主空间弹窗时一顿一顿。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.77",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+          "size": 39887499,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.74",
           "buildVersion": "99",
           "date": "2026-12-12",
@@ -2825,6 +2870,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "3.0.0",
+          "buildVersion": "152",
+          "date": "2026-12-14",
+          "localizedDescription": "# 抖多 3.0 · 概念界面 · 倍速按钮 · 原生私信\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n## 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面。\n- 没铺满的视频（横屏视频等）上下居中，跟右侧按钮列对齐。\n- 右侧按钮列的玻璃胶囊可以在 **设置 → 界面 → 按钮胶囊** 关掉，关掉后只显示图标。\n- 播放时隐藏状态栏；「更多」是就地展开的玻璃面板；点赞、收藏等操作有提示。\n- 「我的」页铺满全屏，切换账号点名字旁边的倒三角。\n\n## 播放\n- 新增倍速按钮：0.75 / 1 / 1.25 / 1.5 / 2 倍循环，只管当前这条，划走恢复。\n- 开着默认静音时，按音量键即解除静音。\n- 黑边填充改成一个开关（封面模糊 / 纯黑），封面提前算好，划到就有；原来逐帧变色的环境光耗电发热，已去掉。\n- 搜索里看过的视频，重开 App 后不会再出现在推荐最前面。\n- 双指滑动时视频不再跟着缩放、拖动；正在看的视频优先下载。\n\n## 转发与私信\n- 分享键直接弹出转发框，好友秒出，最近聊过的排前面，视频卡片直接发给好友。\n- 私信改走原生接口：发送先上屏、后台发出；群聊能打开聊天设置；单聊优先显示好友备注。\n- 陌生人私信：看过返回后未读会清掉，不再计入首页「信息」红点。\n- 「信息」红点计入私信未读，免打扰会话不算。\n\n## 设置\n- 弹幕、双指手势改成折叠展开；双指手势可以选「打开评论」。\n- 搜索历史默认显示 6 条，多了可以展开。\n- 去掉「导出诊断日志」，问题反馈会自动附上日志。\n\n## 修复\n- 进陌生人私信列表闪退。\n- 划走直播松手后还有一会儿声音。\n- 系统通知里有一条格式异常时整页打不开。\n- 清理缓存后连播的新视频起不了播。\n- 续火花被判异常、登录被踢后每次启动还会重发。\n- 评论大图单击画面关不掉。\n- 状态栏被提示窗口顶出灵动岛两侧。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.0.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.0/DouDuo-3.0.0-unsigned.ipa",
+          "size": 22947286,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.3.0",
           "buildVersion": "151",
@@ -3467,6 +3521,15 @@
       "bundleIdentifier": "io.nekohasekai.screensharing",
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "105",
+          "date": "2026-12-13",
+          "localizedDescription": "* Introducing Open Screen Sharing for Windows\n* Improve iPhone Duo support\n* Add an on-screen trackpad in portrait mode on iPhone and iPad\n* Allow customizing shortcut and modifier key mappings between Mac and PC\n* Redesign the full-screen toolbar on macOS\n* Add an option to follow device orientation on Android phones\n* Fixes and improvements\n\n\nUpstream release: https://github.com/nekohasekai/open-screen-sharing/releases/tag/v1.1.0",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
+          "size": 12223656,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "84",
           "date": "2026-12-01",
@@ -3495,6 +3558,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.4.6",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.4.6_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.4.6_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.4.6_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.6_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.6_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.4.6_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.4.6_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.4.6_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/airhand-server_0.4.6_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.4.6_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/airhand-server_0.4.6_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.4.6_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/airhand-server_0.4.6_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.4.6_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.4.6/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.4.6/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.4.6` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.4.6` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.4.6/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* feat(client): resume remote terminals and view them on the host by @sqlpxc in https://github.com/sqlpxc/airhand/pull/245\n* fix(android): reduce playback stutter when auto-cropping on TV by @sqlpxc in https://github.com/sqlpxc/airhand/pull/247\n* fix(macos): stop repeated disk reads from login item checks by @sqlpxc in https://github.com/sqlpxc/airhand/pull/248\n* feat(linux): support native wlr and remember Wayland portal approvals by @sqlpxc in https://github.com/sqlpxc/airhand/pull/249\n* fix(video): pause streaming when the console is minimized by @sqlpxc in https://github.com/sqlpxc/airhand/pull/250\n* feat(android): replace the floating session menu with a tabbed glass side panel by @sqlpxc in https://github.com/\n\n…",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.6/Airhand_0.4.6_ios-unsigned.ipa",
+          "size": 7494084,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.4",
           "buildVersion": "1",
@@ -4123,6 +4195,15 @@
       "bundleIdentifier": "io.s2arm.games",
       "versions": [
         {
+          "version": "0.8.3",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versions left out most of the prepared shaders for some games while still reporting success, so the missing ones are compiled during play and cause extra stutter. Other games are not affected. Updating the app alone doesn't add them. iPhone / iPad builds: the desktop app lists them as having a suggested update; just update the game there. Updating adds the missing shaders, but some scenes may still stutter briefly the first time they appear. To have that step done ahead of time too, build the game again. **Android builds are not flagged automatically, so please build them again.** Games built on a Mac, on Linux or on an iPhone don't have this problem.*\n\n## 修复\n\n- Windows：出包时重新会提前准备好着色器。\n  *Windows: builds prepare shaders ahead of time again.*\n- 出包时如果有一部分着色器没能提前编好，完成页会说明，不再只显示成功。\n  *If some shaders couldn't be prepared ahead of time, the finish page now says so instead of only reporting success.*\n- 部分体积很大的游戏，出包抽取着色器时不再占用十几 GB 内存；内存较小的电脑出这类游戏更稳。\n  *Extracting shaders from some very large games no longer takes well over 10 GB of memory, so building them is more reliable on computers with less memory.*\n\n## 已知问题\n\n- 安卓：天玑 9500 机型可能随机闪退或黑屏，旧版就有。这一版默认关掉了一项我们怀疑有关的显卡功能，可能缓解，还没证实；请天玑 9500 玩家更新 App 后反馈，游戏不用重新出包。这类机型第一次进游戏，准备时间可能变长。\n  *Android: devices with the Dimensity 9500 may randomly crash or show a black screen. This also happens in earlier versions. This release turns off by default a graphics feature we suspect is involved. It may help, but that isn't confirmed yet. If you have one of these devices, please update the app and tell us how it goes; you don't need to rebuild your games for this. On these devices, getting ready may take longer the first time you start a game.*\n- Windows：名字里带空格的游戏，出 iPhone / iPad 包时少了一步提前准备，第一次遇到的画面可能卡一下，不影响正常玩。旧版也有，正在修。\n  *Windows: for games with a space in their name, iPhone / iPad builds skip one preparation step, so a scene may stutter briefly the first time you see it. The game still plays normally. Earlier versions do this too. We're working on a fix.*\n- iPhone / iPad：部分大型游戏在显存快用满时，画面可能停住，需要重开游戏。0.7.3 起就有，正在修。\n  *iPhone / iPad: some large games may freeze when graphics memory is nearly full, and you'll need to restart the game. This has been happening since 0.7.3. We're working on a fix.*\n- iPhone / iPad：个别游戏刚进去时偶尔会闪退，或一直停在加载页；关掉重新打开通常就能进。不是这一版新带的。闪退的原因已经找到，正在修；停在加载页的还在查。\n  *iPhone / iPad: a few games may occasionally crash right after launch or stay on the loading screen. Closing and reopening the game usually works. This isn't new in this release. We've found the cause of the crash and are working on a fix; we're still looking into the loading screen issue.*\n- iPhone / iPad：用第三方工具重签的 S2Arm，在手机上出包时选游戏文件可能没反应，正在查；请先用电脑版出包（#3153）。0.8.2 说明里的 #3153 只修了选错密钥文件的提示，不是这个问题。\n  *iPhone / iPad: in copies of S2Arm re-signed with third-party tools, picking a game file when building on the phone may do nothing. We're investigating; please build on a computer for now (#3153). The #3153 entry in the 0.8.2 notes only covered picking the wrong keys file, not this.*\n- 0.8.2 的其他已知问题在这一版里没有变化。\n  *The other known issues listed for 0.8.2 are unchanged in this release.*\n\n\nUpstream release: https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.1",
           "buildVersion": "1",
           "date": "2026-12-13",
@@ -4399,6 +4480,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1287",
+          "date": "2026-12-14",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1287.ipa",
+          "size": 145950803,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1266",
