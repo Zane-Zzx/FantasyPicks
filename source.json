@@ -2172,6 +2172,15 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "versions": [
         {
+          "version": "1.20.2",
+          "buildVersion": "259",
+          "date": "2026-12-18",
+          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。\n\n\nUpstream release: https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.2",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
+          "size": 22168163,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.20.1",
           "buildVersion": "258",
           "date": "2026-12-17",
@@ -2218,6 +2227,15 @@
     {
       "bundleIdentifier": "com.epiboly.legado",
       "versions": [
+        {
+          "version": "0.1.26",
+          "buildVersion": "41",
+          "date": "2026-12-18",
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。\n\n\nUpstream release: https://github.com/Aminark/legado-ios/releases/tag/v0.1.26",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.26/legado-ios-v0.1.26-build41-unsigned.ipa",
+          "size": 32155485,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.25",
           "buildVersion": "40",
@@ -2629,6 +2647,15 @@
       "bundleIdentifier": "com.ligg.animeflow",
       "versions": [
         {
+          "version": "2.8.1",
+          "buildVersion": "2.8.1",
+          "date": "2026-12-18",
+          "localizedDescription": "## 更新内容\n\n# 2.8.1 更新\n\n## 新增\n\n- Mpv、ExoPlayer(android)、AVPlayer(ios/macos)播放器新增更多挡位的超分辨率选择\n- 播放页数据源弹窗站点列表支持鼠标滚轮滑动 #148 #68\n- 弹幕显示区域调节支持更细挡位 #145\n- 优化数据源获取成功率 #145\n- 播放器添加屏幕锁定按钮 #145\n- 支持导入本地字体 #143\n- 新增制作人列表页面 #140\n- 播放页数据源弹窗支持别名搜索 #140\n\n## 优化\n\n- 播放页数据源弹窗支持鼠标滚轮横向滚动网站列表\n- 优化主页底部导航栏样式并支持拖动切换\n- 重新设计播放页剧集列表布局样式\n\n## 修复\n\n- 修复播放页简介区域部分设备滑动ui时的动画异常问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``\n\n\nUpstream release: https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.1",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.1/AnimeFlow-ios-2.8.1.ipa",
+          "size": 40083240,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.8.0",
           "buildVersion": "2.8.0",
           "date": "2026-12-11",
@@ -2667,6 +2694,15 @@
     {
       "bundleIdentifier": "com.metrolist.MetrolistApp",
       "versions": [
+        {
+          "version": "14.2.0",
+          "buildVersion": "14.2.0",
+          "date": "2026-12-18",
+          "localizedDescription": "# Android Auto, rebuilt\nSearch, a queue and openable pinned playlists in the car. Playback also starts faster and uses less battery.\n\n## Highlights\n- Android Auto search, queue and new car screens (@nyxiereal @Ugoyo @IdanHo @FireLion137)\n- Redesigned Windows installer built with WinUI 3, for x64 and ARM64 (@nyxiereal)\n- Faster playback start, lower battery use and whole-song caching on by default (@nyxiereal @toohiggh)\n- iOS gets casting, Device Connect, every widget and iPhone Duo layouts (@nyxiereal @hehbveh @bryan08tw)\n- Redesigned artist header, sleep timer and predictive back (@applxcake @nyxiereal @mayuur-naik)\n\n## New features\n- Downloaded and liked filters and new sort options in Library (@nyxiereal @mostafaalagamy)\n- Sonosphere and teal.fm scrobbling (@nyxiereal)\n- Opt-in API and MCP server to control Metrolist from other apps (@noelpatata)\n- AI song detection also uses YouTube Music's AI-generated label (@nyxiereal)\n- Neural app icons and an icon picker (@mostafaalagamy @toohiggh)\n- Like button in place of Previous in Android media controls (@PrinceG16)\n- Crossfade switches songs as the next one fades in (@hehbveh)\n- Desktop Classic player layout and a resizable miniplayer with volume (@nyxiereal @7heMech @MolexAlex)\n\n## Fixes\n- Android audio no longer stalls, and plays in the background on Android 17 (@nyxiereal)\n- Cast, DLNA and Sonos playback work again (@nyxiereal @RubeldiRubelda)\n- More reliable downloads, lyrics sync and Discord Rich Presence (@nyxiereal @sahuadarsh0 @hilmoo)\n\nNew contributors: @bryan08tw (#5394), @ifritov-dev (#5682), @FreezWRLD (#5696), @RubeldiRubelda (#5777), @MolexAlex (#5781), @SyberHexen (#5796), @WillyJL (#5877), @shplack (#5902), @PrinceG16 (#5903), @alejandrovegab (#5924), @SnowSzn (#5951), @aph11 (#5963), @Cap-Rehan (#6033), @IdanHo (#6073), @malev1994 (#6128), @mumtazka (#6134), @7heMech (#6148), @Ugoyo (#6150) and @4LPH7 (#6213)\n\nFull changelog: https://github.com/MetrolistGroup/Metrolist/compare/v14.1.0...v14.2.0\n\n\nUpstream release: https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.2.0",
+          "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist.ipa",
+          "size": 51075265,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "14.1.0",
           "buildVersion": "14.1.0",
@@ -3046,6 +3082,15 @@
       "bundleIdentifier": "com.verback.YTLite",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "639",
+          "date": "2026-12-17",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.\n\n\nUpstream release: https://github.com/verback2308/Opaline/releases/tag/1.13.0",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.12.0",
           "buildVersion": "600",
           "date": "2026-09-10",
@@ -3154,6 +3199,15 @@
       "bundleIdentifier": "nz.zheha.poki",
       "versions": [
         {
+          "version": "0.5.4",
+          "buildVersion": "3043",
+          "date": "2026-12-09",
+          "localizedDescription": "**Poki 0.5.4 Beta 1 Release Notes**\n\n**Gemini Live Voice & Models**\n- Added Gemini Live real-time voice with 8 official voices and independent preferences alongside ChatGPT voice.\n- Added continuous session support past 15 minutes and instant opening capture so your first words are never missed.\n- Added Gemini 4 Hydrogen (default for Gemini voice), Gemini 4 Carbon, and GPT-6.2 Astra.\n- Single-step actions (open app, back, home, single swipe) now complete immediately, saving 3–5 seconds per step, with 96% less image transfer during voice tasks.\n- Tasks over 3 seconds sync live progress for accurate status replies; mid-task interruptions preserve context and allow smooth barge-in.\n\n**Faster Phone Control**\n- Significantly reduced wait overhead across taps, swipes, and app switching for snappier multi-step execution.\n- Accelerated page reading across 10 complex apps including WeChat from 7+ seconds (up to 81 seconds) to ~0.4 seconds.\n\n**UI Responsiveness**\n- Resolved 8 smoothness bottlenecks so typing, scrolling, tab switching, and voice interactions stay fluid in long conversations.\n\n**Auto-Unlock & Streamlining**\n- Enabled Auto-Unlock in **Settings › Auto-Unlock** for hands-free task execution.\n- Fixed an issue where new instructions starting with \"continue\" were mistaken for resuming previous tasks.\n- Removed unused screens for a lighter, more reliable experience.\n\n**Additional Improvements**\n- Added a Clash for iOS setup guide and custom Tailscale endpoint support.\n- Added automatic retry on brief network drops before a reply begins.\n- Improved Screen History reliability with full-clear support, plus smoother search, drafts, and archived chat continuation.\n- Refined customization switching and added Dynamic Type and Reduce Motion support.\n\n**Contributors**\nThanks to everyone who contributed to this release: `@ScottH1122`, `@JosssphZhou`, `@Dreaminmaster`, `@ZhehanZhang`, `@ImSingee`.\n\n**Download**\nhttps://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1 *(iOS build 3043; desktop PokiSetup remains on v0.2.11.)*\n\n\nUpstream release: https://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+          "size": 155268802,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.5.3",
           "buildVersion": "2994",
           "date": "2026-12-07",
@@ -3228,6 +3282,15 @@
     {
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
+        {
+          "version": "1.0.199",
+          "buildVersion": "199",
+          "date": "2026-12-17",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.198...v1.0.199\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.199",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.199/opencode-mobile.ipa",
+          "size": 58996465,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.194",
           "buildVersion": "194",
@@ -3702,6 +3765,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.5.1",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.5.1_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.5.1_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.5.1_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.1_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.1_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.5.1_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.5.1_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.5.1_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/airhand-server_0.5.1_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.5.1_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/airhand-server_0.5.1_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.5.1_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/airhand-server_0.5.1_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.5.1_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.5.1/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.5.1/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.5.1` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.5.1` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.5.1/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* feat(client,windows): open remote apps like local windows by @sqlpxc in https://github.com/sqlpxc/airhand/pull/298\n* fix(client,web): refine console controls and keep appearance settings across restarts by @sqlpxc in https://github.com/sqlpxc/airhand/pull/299\n* chore: release 0.5.1 by @sqlpxc in https://github.com/sqlpxc/airhand/pull/300\n\n\n**Full Changelog**: https://github.com/sqlpxc/airhand/compare/v0.5.0...v0.5.1\n\nUpstream release: https://github.com/sqlpxc/airhand/releases/tag/v0.5.1",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.5.1/Airhand_0.5.1_ios-unsigned.ipa",
+          "size": 7727325,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.7",
           "buildVersion": "1",
@@ -4653,6 +4725,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1368",
+          "date": "2026-12-18",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1368.ipa",
+          "size": 146155370,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1327",
           "date": "2026-12-17",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -4784,6 +4865,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1797567068",
+          "date": "2026-12-18",
+          "localizedDescription": "iFly 1.0.0 (build 1797567068) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797567068/iFly-1.0.0-1797567068.ipa",
+          "size": 111260659,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1796967011",
