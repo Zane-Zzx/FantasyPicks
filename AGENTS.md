@@ -95,6 +95,10 @@
 | OldOS | `zzanehip/The-OldOS-Project` | `^OldOS\.ipa$` |
 | Flappy Bird | `brandonplank/flappybird` | `^org\.brandonplank\.flappybird\.ipa$` |
 | GestaltX | `huami1314/GestaltX` | `^GestaltX_.*\.ipa$` |
+| WQ Files | `kolbicz/WQFiles` | `^WQFiles\.ipa$` |
+| AirBeep | `LinkPass888/AirBeep` | `^airbeep-v[0-9.]+-unsigned\.ipa$` |
+| Gester | `sasobhabha/Gester` | `^Gester-[0-9.]+\.ipa$` |
+| iPadn | `mengangs/ipadn` | `^iPadn-[0-9.]+-unsigned\.ipa$` |
 
 ## 文件说明
 

@@ -101,7 +101,11 @@
     "com.joemattiello.iFly",
     "com.zurac.BudgetBuddy",
     "org.brandonplank.flappybird",
-    "com.huami.gestultx"
+    "com.huami.gestultx",
+    "cz.kolbi.wqfiles",
+    "com.linkpass888.airbeep",
+    "com.kamui.escape",
+    "app.local.iPadn"
   ],
   "apps": [
     {
@@ -5112,6 +5116,120 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
           "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "versions": [
+        {
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n  \n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@fo\n\n…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "WQ Files",
+      "developerName": "kolbicz",
+      "subtitle": "文件管理、缓存清理与应用数据备份",
+      "localizedDescription": "WQ Files 可浏览文件、清理缓存、备份和恢复应用数据。可访问的目录取决于系统版本和签名权限，清理前请先备份重要数据。本源收录适用于 AltStore 和 SideStore 的普通侧载版。",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/v0.9.75/icons/AppIcon1024.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "27",
+          "date": "2026-12-15",
+          "localizedDescription": "## [3.0.8] - 2026-12-15\n\n### English / Fixed\n- **Silencing no longer fails when a tone file is missing.** On some iOS 27\n  devices StopDisclosure.caf is absent or replaced by a folder; AirBeep now\n  skips unreadable optional files instead of failing and rolling back.\n\n### English / Changed\n- **iCloud Drive hint restored.** AirBeep still needs iCloud Drive. When the\n  tone files cannot be reached, the home screen again tells you to turn on\n  iCloud Drive for the Files app, and the note below the switches is back.\n- **Signature warning shows once.** The alert about a certificate\n  application-identifier that does not match the bundle id now appears on\n  first launch after install only, not every time the app opens.\n- Lock confirmation title unified to \"Lock cache\"; Chinese copy spacing fixed.\n\n---\n\n### 中文 / 修复\n- **提示音文件缺失时静音不再失败。** 部分 iOS 27 设备上 StopDisclosure.caf\n  缺失或被换成目录，AirBeep 现在会跳过读不到的可选文件，不再静音失败回滚。\n\n### 中文 / 变更\n- **恢复 iCloud 云盘提示。** AirBeep 仍需要开启 iCloud 云盘。无法访问提示音\n  文件时，首页会重新提示开启「文件」App 的 iCloud 云盘，开关下方的提醒也已恢复。\n- **签名提醒只弹一次。** 证书 application-identifier 与 bundle id 不一致的弹窗，\n  改为安装后首次打开时提示，不再每次打开都弹。\n- 锁定弹窗标题统一为「锁定缓存」，证书提示中文加空格。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。\n\n\nUpstream release: https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "size": 255858,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "name": "AirBeep",
+      "developerName": "LinkPass888",
+      "subtitle": "通话录音提示音管理与恢复",
+      "localizedDescription": "AirBeep 可将系统通话录音提示音静音，并备份和恢复原始提示音。需在「文件」中启用 iCloud 云盘，兼容性随系统版本而异。静音可能使通话对方无法获知录音，请事先告知对方并取得必要同意。",
+      "iconURL": "https://raw.githubusercontent.com/LinkPass888/AirBeep/v3.0.8/airbeep/Assets.xcassets/AppIcon.appiconset/icon-light.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.kamui.escape",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "241",
+          "date": "2026-11-08",
+          "localizedDescription": "Updated from sasobhabha/Gester v1\n\nUpstream release: https://github.com/sasobhabha/Gester/releases/tag/v1",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
+          "size": 4322369,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "name": "Gester",
+      "developerName": "sasobhabha",
+      "subtitle": "MobileGestalt 配置编辑与壁纸管理",
+      "localizedDescription": "Gester 可编辑设备功能配置、管理自定义壁纸，并备份和恢复设置。安装包标注的最低系统版本为 iOS 14.0，作者仅声明支持 iOS 27.0.1 至 27.2。iOS 27.2 上默认方式需要 App Group，修改前请先备份。",
+      "iconURL": "https://raw.githubusercontent.com/sasobhabha/Gester/v1/src/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "app.local.iPadn",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23",
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\r\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\r\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\r\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\r\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\r\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\r\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\r\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\r\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\r\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\r\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\r\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\r\n\r\n---\r\n\r\n### 📢 官方频道与反馈说明\r\n\r\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\r\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\r\n\r\n### ⚠️ TestFlight 实验性说明与免责声明\r\n\r\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\r\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\r\n\r\n### 📦 安装包与签名源\r\n\r\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\r\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\r\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\r\n\r\n---\r\n\r\n### English\r\n\r\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\r\n\r\n#### Fixes & Improvements Since v2.3.4\r\n\r\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\r\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of bac\n\n…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "name": "iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 历史版本下载与已购应用管理",
+      "localizedDescription": "iPadn 可查询 App Store 历史版本、管理已购应用和下载已获授权的安装包。本源收录含实时活动扩展的标准版。作者已将公开发行版归档在 2.3.5，后续版本不通过公开源更新。部分功能需要登录 Apple 账户，可能受服务端变化影响。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/v2.3.5/docs/images/icon.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+          "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
         }
       }
     }

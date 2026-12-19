@@ -2144,5 +2144,83 @@
         "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
       }
     }
+  },
+  {
+    "name": "WQ Files",
+    "github": "kolbicz/WQFiles",
+    "assetRegex": "^WQFiles\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "kolbicz",
+    "subtitle": "文件管理、缓存清理与应用数据备份",
+    "description": "WQ Files 可浏览文件、清理缓存、备份和恢复应用数据。可访问的目录取决于系统版本和签名权限，清理前请先备份重要数据。本源收录适用于 AltStore 和 SideStore 的普通侧载版。",
+    "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/v0.9.75/icons/AppIcon1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+      }
+    }
+  },
+  {
+    "name": "AirBeep",
+    "github": "LinkPass888/AirBeep",
+    "assetRegex": "^airbeep-v[0-9.]+-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "LinkPass888",
+    "subtitle": "通话录音提示音管理与恢复",
+    "description": "AirBeep 可将系统通话录音提示音静音，并备份和恢复原始提示音。需在「文件」中启用 iCloud 云盘，兼容性随系统版本而异。静音可能使通话对方无法获知录音，请事先告知对方并取得必要同意。",
+    "iconURL": "https://raw.githubusercontent.com/LinkPass888/AirBeep/v3.0.8/airbeep/Assets.xcassets/AppIcon.appiconset/icon-light.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Gester",
+    "github": "sasobhabha/Gester",
+    "assetRegex": "^Gester-[0-9.]+\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "sasobhabha",
+    "subtitle": "MobileGestalt 配置编辑与壁纸管理",
+    "description": "Gester 可编辑设备功能配置、管理自定义壁纸，并备份和恢复设置。安装包标注的最低系统版本为 iOS 14.0，作者仅声明支持 iOS 27.0.1 至 27.2。iOS 27.2 上默认方式需要 App Group，修改前请先备份。",
+    "iconURL": "https://raw.githubusercontent.com/sasobhabha/Gester/v1/src/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "iPadn",
+    "github": "mengangs/ipadn",
+    "assetRegex": "^iPadn-[0-9.]+-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "mengangs",
+    "subtitle": "App Store 历史版本下载与已购应用管理",
+    "description": "iPadn 可查询 App Store 历史版本、管理已购应用和下载已获授权的安装包。本源收录含实时活动扩展的标准版。作者已将公开发行版归档在 2.3.5，后续版本不通过公开源更新。部分功能需要登录 Apple 账户，可能受服务端变化影响。",
+    "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/v2.3.5/docs/images/icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+        "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+      }
+    }
   }
 ]
