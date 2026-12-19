@@ -2733,6 +2733,15 @@
       "bundleIdentifier": "com.zarz.mornye",
       "versions": [
         {
+          "version": "5.5.5",
+          "buildVersion": "183",
+          "date": "2026-12-18",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Automatic backups to a folder you choose**: Turn on *Back up automatically* on the Backup page and pick a folder. Mornye saves a backup there daily or weekly when you open the app, keeps the newest 3 and leaves every other file in the folder alone. A folder outside the app keeps your backups when the app is removed or reinstalled. The page shows when the last backup was saved, or why it failed.\n- **Transcripts for podcasts and audiobooks**: Episodes and books now have a *Transcript* in the player, where songs have lyrics. Mornye uses the subtitles a show publishes in its feed or an SRT, VTT or LRC file beside the audio, and *Import Subtitles* opens one of your own. When there are none, *Transcribe on Device* writes them with the Whisper speech model, an optional 60 MB download, and the audio stays on your device. Timed lines light up as they are spoken, and your AI translation service can translate a transcript and show it beside the original. The round button over the text, where the lyrics options sit for songs, holds translation, chapters, text size and timing.\n- **Speed and pitch for each song**: Turn on *Remember for this song* in Speed and pitch and that song plays at its own speed and pitch every time it starts, while other songs keep the usual ones. A pin beside the speed in the player shows a song that has its own. Podcasts and audiobooks get the same switch for a whole show or book.\n- **Albums play straight through with AutoMix**: When the next song is the next track of the same album, AutoMix leaves it unmixed and it follows the way the album was made, without a gap when *Gapless playback* is on. Other songs still mix. Turn off *Play albums straight through* in the AutoMix settings to mix albums too.\n- **See a cover up close**: Tap the cover on an album, playlist or song page, or choose *View Cover* in the playing song's menu, to see the artwork full screen at the largest size Mornye can get. Pinch, double-tap or use the mouse wheel to zoom in, drag to look around, and save or share the picture. Swipe down on a phone, or press Esc or click beside the picture on a computer, to close it.\n- **Search your Library by lyrics**: Type a line you remember in the Library's search and the songs whose saved lyrics contain it show up with the other results. The first search reads every song's lyrics once, which can take a while.\n- **Playlist files from your Library folders**: M3U and M3U8 playlists kept in a Library folder now show under Playlists and play like any other playlist. The playlist page counts the songs it names that the Library does not have.\n- **Folder playlists stay in sync**: A playlist made from a Library folder now adds and removes songs to match the folder each time your Library is scanned.\n- **A see-through player widget on Android**: The home screen widget's settings have a *Transparency* slider. The wallpaper shows through the widget's background while the cover, the text and the buttons stay solid, and a fine edge line keeps its shape. Hold the widget and choose its settings or edit button to set it; *Light* suits a bright wallpaper, *Dark* and *Artwork colors* a dark one. A small widget that its cover fills shows the wallpaper only while a song has no cover.\n- **Player widget in more sizes on Android**: The home screen widget now goes down to one cell and one row, and up to 4 by 4. One cell is the cover with a play button, and one row is a strip with the title. Most sizes show how far the song has played, and at 4 by 4 the widget adds shuffle, repeat, the Loved star, the file's quality and the next song. A widget one column wide and several rows tall shows a square cover instead of a stretched layout. Thanks @Ironmasko.\n- **Lyrics timing for each audio output**: On a phone, the lyrics timing for all songs is now kept for each output, so a car or Bluetooth speaker whose sound ar\n\n…",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-ios-unsigned.ipa",
+          "size": 39977719,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "5.5.1",
           "buildVersion": "182",
           "date": "2026-12-05",
@@ -2997,6 +3006,15 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
         {
+          "version": "3.0.6",
+          "buildVersion": "158",
+          "date": "2026-12-19",
+          "localizedDescription": "# DouDuo 3.0.6\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n## 优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.0.6",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
+          "size": 24494370,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.4",
           "buildVersion": "156",
           "date": "2026-12-16",
@@ -3199,6 +3217,15 @@
       "bundleIdentifier": "nz.zheha.poki",
       "versions": [
         {
+          "version": "0.5.5",
+          "buildVersion": "3047",
+          "date": "2026-12-18",
+          "localizedDescription": "# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is drawn rather than the row center, constrained picker wheel gestures to the target column, protected taps from Dynamic Island and bottom safe-area clipping, and recovered stalled accessibility reads with a bounded snapshot.\n- Preserved cursor position and text selection when a draft updates (#954), stopped lagged SwiftUI re-renders from rewinding committed Chinese during Pinyin composition, and prevented uncommitted Pinyin text from being sent.\n- Captured opening speech before Soniox connects and during direct app launches, split back-to-back Soniox commands cleanly across turn boundaries, yielded the microphone to external media without cancelling active tasks, rebuilt silent foreground capture once without reconnecting, stopped Fast Voice when a requested app is not in the foreground, and guided first-time background voice authorization back to Poki.\n- Fixed conversation titles overlappin\n\n…",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
+          "size": 156220183,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.5.4",
           "buildVersion": "3043",
           "date": "2026-12-09",
@@ -3282,6 +3309,15 @@
     {
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
+        {
+          "version": "1.0.202",
+          "buildVersion": "202",
+          "date": "2026-12-18",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.201...v1.0.202\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.202",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.202/opencode-mobile.ipa",
+          "size": 59001530,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.199",
           "buildVersion": "199",
@@ -3765,6 +3801,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.5.3",
+          "buildVersion": "1",
+          "date": "2026-12-18",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.5.3_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.5.3_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.5.3_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.3_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.3_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.5.3_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.5.3_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.5.3_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/airhand-server_0.5.3_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.5.3_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/airhand-server_0.5.3_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.5.3_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/airhand-server_0.5.3_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.5.3_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.5.3/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.5.3/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.5.3` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.5.3` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.5.3/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* fix(client,web): open saved devices in Remote desktop and slim the session toolbar by @sqlpxc in https://github.com/sqlpxc/airhand/pull/322\n* fix(android,ios): restore mode switching and default saved devices to remote control by @sqlpxc in https://github.com/sqlpxc/airhand/pull/323\n* chore: release 0.5.3 by @sqlpxc in https://github.com/sqlpxc/airhand/pull/324\n\n\n**Full Changelog**: https://github.com/sqlpxc/airhand/compare/v0.5.2...v0.5.3\n\nUpstream release: https://github.com/sqlpxc/airhand/releases/tag/v0.5.3",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.5.3/Airhand_0.5.3_ios-unsigned.ipa",
+          "size": 7754607,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.5.1",
           "buildVersion": "1",
@@ -4725,6 +4770,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1391",
+          "date": "2026-12-19",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1391.ipa",
+          "size": 146169445,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1368",
           "date": "2026-12-18",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -4865,6 +4919,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1797634388",
+          "date": "2026-12-18",
+          "localizedDescription": "iFly 1.0.0 (build 1797634388) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797634388/iFly-1.0.0-1797634388.ipa",
+          "size": 111298945,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1797567068",
